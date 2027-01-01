@@ -98,7 +98,7 @@
     "title": "Project Gutenberg",
     "subtitle": "Free online books in epub format",
     "url": "https://www.gutenberg.org/browse/languages/ja",
-    "icon": "GLOBE",
+    "icon": "BOOK",
     "type": "Classics",
     "lengthLabel": "~30 classic works",
     "description": "Find classic books in epub format"
