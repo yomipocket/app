@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updatedAt": "2026-12-31",
   "tracks": [
-   {
+    {
       "id": "n5_originals",
       "title": "JLPT N5 Originals",
       "subtitle": "Original beginner stories written in gentle N5 Japanese, growing steadily in length.",
@@ -87,7 +87,8 @@
           "type": "Fable",
           "directImport": true,
           "lengthLabel": "~4 min · Very short fable",
-          "description": "Two rival frogs promise to settle a quarrel after winter hibernation, only to see each other differently in spring."
+          "description": "Two rival frogs promise to settle a quarrel after winter hibernation, only to see each other differently in spring.",
+          "author": "新美南吉"
         },
         {
           "id": "aozora_little_grass_sun",
@@ -98,7 +99,8 @@
           "type": "Fairy Tale",
           "directImport": true,
           "lengthLabel": "~4 min · Very short story",
-          "description": "A tiny blade of grass sprouts by a garden fence in early spring, stretching eagerly toward the warm sun."
+          "description": "A tiny blade of grass sprouts by a garden fence in early spring, stretching eagerly toward the warm sun.",
+          "author": "小川未明"
         },
         {
           "id": "aozora_utility_pole_man",
@@ -109,7 +111,8 @@
           "type": "Fable",
           "directImport": true,
           "lengthLabel": "~5 min · Quirky fable",
-          "description": "A lonely man who dislikes people strikes up an unlikely friendship and goes for a walk with a utility pole."
+          "description": "A lonely man who dislikes people strikes up an unlikely friendship and goes for a walk with a utility pole.",
+          "author": "小川未明"
         },
         {
           "id": "aozora_moon_and_seal",
@@ -120,7 +123,8 @@
           "type": "Fairy Tale",
           "directImport": true,
           "lengthLabel": "~6 min · Fairy tale",
-          "description": "On a frozen northern sea, a grieving seal asks the gentle moon for news and receives a surprising gift."
+          "description": "On a frozen northern sea, a grieving seal asks the gentle moon for news and receives a surprising gift.",
+          "author": "小川未明"
         }
       ]
     },
@@ -140,7 +144,8 @@
           "type": "Folk Tale",
           "directImport": true,
           "lengthLabel": "~6 min · Folk tale",
-          "description": "Born from a giant peach, a brave boy befriends a dog, monkey, and pheasant to set sail for Ogre Island."
+          "description": "Born from a giant peach, a brave boy befriends a dog, monkey, and pheasant to set sail for Ogre Island.",
+          "author": "楠山正雄"
         },
         {
           "id": "aozora_urashima_taro",
@@ -151,7 +156,8 @@
           "type": "Folk Tale",
           "directImport": true,
           "lengthLabel": "~7 min · Folk tale",
-          "description": "After rescuing a sea turtle, a fisherman rides beneath the waves to the Dragon Palace where time moves strangely."
+          "description": "After rescuing a sea turtle, a fisherman rides beneath the waves to the Dragon Palace where time moves strangely.",
+          "author": "楠山正雄"
         },
         {
           "id": "aozora_tongue_cut_sparrow",
@@ -162,7 +168,8 @@
           "type": "Folk Tale",
           "directImport": true,
           "lengthLabel": "~7 min · Folk tale",
-          "description": "A kind old man journeys into the mountains to find his missing sparrow and faces a choice between two boxes."
+          "description": "A kind old man journeys into the mountains to find his missing sparrow and faces a choice between two boxes.",
+          "author": "楠山正雄"
         },
         {
           "id": "aozora_issun_boshi",
@@ -173,7 +180,8 @@
           "type": "Folk Tale",
           "directImport": true,
           "lengthLabel": "~8 min · Folk tale",
-          "description": "A thumb-sized boy paddles to Kyoto in a soup bowl, determined to prove himself against towering ogres."
+          "description": "A thumb-sized boy paddles to Kyoto in a soup bowl, determined to prove himself against towering ogres.",
+          "author": "楠山正雄"
         },
         {
           "id": "aozora_hanasaka_jijii",
@@ -184,77 +192,78 @@
           "type": "Folk Tale",
           "directImport": true,
           "lengthLabel": "~8 min · Folk tale",
-          "description": "A loyal dog brings fortune to a kind old couple while their greedy neighbor learns the cost of imitation."
+          "description": "A loyal dog brings fortune to a kind old couple while their greedy neighbor learns the cost of imitation.",
+          "author": "楠山正雄"
         }
       ]
     },
-   {
-  "id": "n4_originals",
-  "title": "JLPT N4 Originals",
-  "subtitle": "Longer original mysteries and folklore written in natural N4 Japanese.",
-  "shortLabel": "N4 Stories",
-  "tone": "calm",
-  "stories": [
     {
-      "id": "n4_five_minutes_in_the_dark",
-      "title": "五分間の停電 · Five Minutes in the Dark",
-      "subtitle": "JLPT N4 · Original Graded Story",
-      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/five_minutes_in_the_dark.json",
-      "format": "json",
-      "difficulty": "EASY",
-      "type": "Detective / Whodunit Mystery",
-      "directImport": true,
-      "lengthLabel": "~4 min · Short story",
-      "description": "During a sudden five-minute blackout, a priceless stone vanishes inside a locked room."
-    },
-    {
-      "id": "n4_the_crow_s_promise_at_night",
-      "title": "夜のカラスと約束 · The Crow's Promise at Night",
-      "subtitle": "JLPT N4 · Original Graded Story",
-      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_crow_s_promise_at_night.json",
-      "format": "json",
-      "difficulty": "EASY",
-      "type": "Supernatural / Folklore Twist",
-      "directImport": true,
-      "lengthLabel": "~7 min · Short story",
-      "description": "Perched above a quiet village, one mountain crow watches a secret promise unfold."
-    },
-    {
-      "id": "n4_the_third_tuesday",
-      "title": "三回目の火曜日 · The Third Tuesday",
-      "subtitle": "JLPT N4 · Original Graded Story",
-      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_third_tuesday.json",
-      "format": "json",
-      "difficulty": "EASY",
-      "type": "Sci-Fi / Time-Loop Mystery",
-      "directImport": true,
-      "lengthLabel": "~10 min · Short story",
-      "description": "One man keeps reliving Tuesday morning, until a stranger reveals who broke time."
-    },
-    {
-      "id": "n4_the_building_without_a_fourth_floor",
-      "title": "四階のないビル · The Building Without a Fourth Floor",
-      "subtitle": "JLPT N4 · Original Graded Story",
-      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_building_without_a_fourth_floor.json",
-      "format": "json",
-      "difficulty": "EASY",
-      "type": "Psychological Suspense / Strange Building",
-      "directImport": true,
-      "lengthLabel": "~12 min · Short story",
-      "description": "Hired to deliver one sealed box, I discover a hidden floor between three and five."
-    },
-    {
-      "id": "n4_the_record_of_the_snow_mountain",
-      "title": "雪山の記録 · The Record of the Snow Mountain",
-      "subtitle": "JLPT N4 · Original Graded Story",
-      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_record_of_the_snow_mountain.json",
-      "format": "json",
-      "difficulty": "EASY",
-      "type": "Expedition / Historical Adventure",
-      "directImport": true,
-      "lengthLabel": "~16 min · Novelette",
-      "description": "Three climbers brave a deadly blizzard searching for a vanished expedition's final secret."
-    }
+      "id": "n4_originals",
+      "title": "JLPT N4 Originals",
+      "subtitle": "Longer original mysteries and folklore written in natural N4 Japanese.",
+      "shortLabel": "N4 Stories",
+      "tone": "calm",
+      "stories": [
+        {
+          "id": "n4_five_minutes_in_the_dark",
+          "title": "五分間の停電 · Five Minutes in the Dark",
+          "subtitle": "JLPT N4 · Original Graded Story",
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/five_minutes_in_the_dark.json",
+          "format": "json",
+          "difficulty": "EASY",
+          "type": "Detective / Whodunit Mystery",
+          "directImport": true,
+          "lengthLabel": "~4 min · Short story",
+          "description": "During a sudden five-minute blackout, a priceless stone vanishes inside a locked room."
+        },
+        {
+          "id": "n4_the_crow_s_promise_at_night",
+          "title": "夜のカラスと約束 · The Crow's Promise at Night",
+          "subtitle": "JLPT N4 · Original Graded Story",
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_crow_s_promise_at_night.json",
+          "format": "json",
+          "difficulty": "EASY",
+          "type": "Supernatural / Folklore Twist",
+          "directImport": true,
+          "lengthLabel": "~7 min · Short story",
+          "description": "Perched above a quiet village, one mountain crow watches a secret promise unfold."
+        },
+        {
+          "id": "n4_the_third_tuesday",
+          "title": "三回目の火曜日 · The Third Tuesday",
+          "subtitle": "JLPT N4 · Original Graded Story",
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_third_tuesday.json",
+          "format": "json",
+          "difficulty": "EASY",
+          "type": "Sci-Fi / Time-Loop Mystery",
+          "directImport": true,
+          "lengthLabel": "~10 min · Short story",
+          "description": "One man keeps reliving Tuesday morning, until a stranger reveals who broke time."
+        },
+        {
+          "id": "n4_the_building_without_a_fourth_floor",
+          "title": "四階のないビル · The Building Without a Fourth Floor",
+          "subtitle": "JLPT N4 · Original Graded Story",
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_building_without_a_fourth_floor.json",
+          "format": "json",
+          "difficulty": "EASY",
+          "type": "Psychological Suspense / Strange Building",
+          "directImport": true,
+          "lengthLabel": "~12 min · Short story",
+          "description": "Hired to deliver one sealed box, I discover a hidden floor between three and five."
+        },
+        {
+          "id": "n4_the_record_of_the_snow_mountain",
+          "title": "雪山の記録 · The Record of the Snow Mountain",
+          "subtitle": "JLPT N4 · Original Graded Story",
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_record_of_the_snow_mountain.json",
+          "format": "json",
+          "difficulty": "EASY",
+          "type": "Expedition / Historical Adventure",
+          "directImport": true,
+          "lengthLabel": "~16 min · Novelette",
+          "description": "Three climbers brave a deadly blizzard searching for a vanished expedition's final secret."
+        }
       ]
     },
     {
@@ -273,7 +282,8 @@
           "type": "Fairy Tale",
           "directImport": true,
           "lengthLabel": "~5 min · Very short story",
-          "description": "On a warm spring day, a mother and her two children share a river ferry with a stern-looking samurai. One scene, lively dialogue, and under 1,000 characters make it an effortless first win."
+          "description": "On a warm spring day, a mother and her two children share a river ferry with a stern-looking samurai. One scene, lively dialogue, and under 1,000 characters make it an effortless first win.",
+          "author": "新美南吉"
         },
         {
           "id": "aozora_golden_hoop",
@@ -284,7 +294,8 @@
           "type": "Fairy Tale",
           "directImport": true,
           "lengthLabel": "~6 min · Very short story",
-          "description": "On a bright winter afternoon, a recovering boy meets a quiet companion rolling a shining golden hoop down the street. Short sentences and modern kana make it an easy warm-up."
+          "description": "On a bright winter afternoon, a recovering boy meets a quiet companion rolling a shining golden hoop down the street. Short sentences and modern kana make it an easy warm-up.",
+          "author": "小川未明"
         },
         {
           "id": "aozora_blue_button",
@@ -295,7 +306,8 @@
           "type": "Fairy Tale",
           "directImport": true,
           "lengthLabel": "~6 min · Short story",
-          "description": "A small lost blue button sets off a quiet, tender chain of moments in modern kanji and kana. Short paragraphs make it an approachable warm-up read."
+          "description": "A small lost blue button sets off a quiet, tender chain of moments in modern kanji and kana. Short paragraphs make it an approachable warm-up read.",
+          "author": "小川未明"
         },
         {
           "id": "aozora_moonlit_glasses",
@@ -306,7 +318,8 @@
           "type": "Fairy Tale",
           "directImport": true,
           "lengthLabel": "~8 min · Fairy tale",
-          "description": "On a quiet moonlit evening, an old woman buys a pair of glasses from a curious peddler—and suddenly sees a magical visitor at her door. Short, poetic sentences that feel rewarding to finish in one sitting."
+          "description": "On a quiet moonlit evening, an old woman buys a pair of glasses from a curious peddler—and suddenly sees a magical visitor at her door. Short, poetic sentences that feel rewarding to finish in one sitting.",
+          "author": "小川未明"
         }
       ]
     },
@@ -326,7 +339,8 @@
           "type": "Fairy Tale",
           "directImport": true,
           "lengthLabel": "~8 min · Short story",
-          "description": "Two border guards from neighboring countries—an older man and a young soldier—pass quiet days together beside a blooming wild rose. Plain grammar, gentle repetition, and a moving ending make it an ideal early read."
+          "description": "Two border guards from neighboring countries—an older man and a young soldier—pass quiet days together beside a blooming wild rose. Plain grammar, gentle repetition, and a moving ending make it an ideal early read.",
+          "author": "小川未明"
         },
         {
           "id": "aozora_mittens",
@@ -337,7 +351,8 @@
           "type": "Fairy Tale",
           "directImport": true,
           "lengthLabel": "~10 min · Short story",
-          "description": "A young fox ventures into a snowy town for the very first time to buy warm winter mittens. Gentle dialogue and cozy winter imagery make this one of the warmest first reads in Japanese."
+          "description": "A young fox ventures into a snowy town for the very first time to buy warm winter mittens. Gentle dialogue and cozy winter imagery make this one of the warmest first reads in Japanese.",
+          "author": "新美南吉"
         },
         {
           "id": "aozora_fox_messenger",
@@ -348,7 +363,8 @@
           "type": "Fairy Tale",
           "directImport": true,
           "lengthLabel": "~10 min · Short story",
-          "description": "A brisk, character-driven story written in clean modern orthography. Natural conversation keeps sentence structure familiar before stepping up to medium classics."
+          "description": "A brisk, character-driven story written in clean modern orthography. Natural conversation keeps sentence structure familiar before stepping up to medium classics.",
+          "author": "新美南吉"
         },
         {
           "id": "aozora_gongoro_bell",
@@ -359,7 +375,8 @@
           "type": "Folk Tale",
           "directImport": true,
           "lengthLabel": "~12 min · Village story",
-          "description": "Set around a temple bell in a rural town, this lively tale blends everyday dialogue with gentle humor. Written in modern kanji and kana with clear scene breaks."
+          "description": "Set around a temple bell in a rural town, this lively tale blends everyday dialogue with gentle humor. Written in modern kanji and kana with clear scene breaks.",
+          "author": "新美南吉"
         }
       ]
     },
@@ -379,7 +396,8 @@
           "type": "Fairy Tale",
           "directImport": true,
           "lengthLabel": "~12 min · Folkloric tale",
-          "description": "A quiet, hardworking mother in a mountain village watches over her child and the family apple orchard. Steady narration and modern spelling keep the pace comfortable."
+          "description": "A quiet, hardworking mother in a mountain village watches over her child and the family apple orchard. Steady narration and modern spelling keep the pace comfortable.",
+          "author": "小川未明"
         },
         {
           "id": "aozora_yamanashi",
@@ -390,7 +408,8 @@
           "type": "Classic",
           "directImport": true,
           "lengthLabel": "~10 min · Two-scene fairy tale",
-          "description": "Seen through two lantern slides in May and December, a pair of young crabs watch light, bubbles, and a fallen wild pear drift through their stream. Short in length, yet rich in sensory imagery and playful sound words."
+          "description": "Seen through two lantern slides in May and December, a pair of young crabs watch light, bubbles, and a fallen wild pear drift through their stream. Short in length, yet rich in sensory imagery and playful sound words.",
+          "author": "宮沢賢治"
         },
         {
           "id": "aozora_nighthawk_star",
@@ -401,7 +420,8 @@
           "type": "Classic",
           "directImport": true,
           "lengthLabel": "~12 min · Classic short story",
-          "description": "Teased by larger birds for his plain looks, a gentle nighthawk climbs higher into the cold night sky until he burns as a quiet blue star near Cassiopeia."
+          "description": "Teased by larger birds for his plain looks, a gentle nighthawk climbs higher into the cold night sky until he burns as a quiet blue star near Cassiopeia.",
+          "author": "宮沢賢治"
         },
         {
           "id": "aozora_flower_tree_thieves",
@@ -412,7 +432,8 @@
           "type": "Folk Tale",
           "directImport": true,
           "lengthLabel": "~20 min · Village story",
-          "description": "Five thieves slip into a peaceful village looking for easy loot, only to be disarmed by the townspeople's kindness. Simple sentences paired with everyday craft words build reading stamina."
+          "description": "Five thieves slip into a peaceful village looking for easy loot, only to be disarmed by the townspeople's kindness. Simple sentences paired with everyday craft words build reading stamina.",
+          "author": "新美南吉"
         }
       ]
     },
@@ -432,7 +453,8 @@
           "type": "Classic",
           "directImport": true,
           "lengthLabel": "~15 min · Classic short story",
-          "description": "Eight-year-old Ryohei helps two rail workers push a construction handcar far down the line, then has to walk home alone as dusk settles over the tracks."
+          "description": "Eight-year-old Ryohei helps two rail workers push a construction handcar far down the line, then has to walk home alone as dusk settles over the tracks.",
+          "author": "芥川龍之介"
         },
         {
           "id": "aozora_ozbel_elephant",
@@ -443,7 +465,8 @@
           "type": "Fable",
           "directImport": true,
           "lengthLabel": "~20 min · Five-part fable",
-          "description": "A greedy landowner puts a trusting white elephant to work until the other elephants rally to free it. Lively dialogue and five short Sunday sections keep a longer story moving."
+          "description": "A greedy landowner puts a trusting white elephant to work until the other elephants rally to free it. Lively dialogue and five short Sunday sections keep a longer story moving.",
+          "author": "宮沢賢治"
         },
         {
           "id": "aozora_gauche_cellist",
@@ -454,7 +477,8 @@
           "type": "Classic",
           "directImport": true,
           "lengthLabel": "~20 min · Episodic story",
-          "description": "Scolded by his conductor before a big concert, a clumsy town cellist gets unexpected late-night practice visits from neighborhood animals. Repeating nightly visits keep the vocabulary easy to follow."
+          "description": "Scolded by his conductor before a big concert, a clumsy town cellist gets unexpected late-night practice visits from neighborhood animals. Repeating nightly visits keep the vocabulary easy to follow.",
+          "author": "宮沢賢治"
         },
         {
           "id": "aozora_toshishun",
@@ -465,7 +489,8 @@
           "type": "Classic",
           "directImport": true,
           "lengthLabel": "~20 min · Literary tale",
-          "description": "After gaining and losing two fortunes in ancient Luoyang, a young man asks a mountain sage to train him—only to face a test of silence. Uses the modern-kana Aozora edition rather than the older spelling file."
+          "description": "After gaining and losing two fortunes in ancient Luoyang, a young man asks a mountain sage to train him—only to face a test of silence. Uses the modern-kana Aozora edition rather than the older spelling file.",
+          "author": "芥川龍之介"
         }
       ]
     },
@@ -485,7 +510,8 @@
           "type": "Classic",
           "directImport": true,
           "lengthLabel": "~12 min · Literary classic",
-          "description": "One tiny act of mercy earns a notorious thief a single shimmering spider's thread reaching down from paradise. A crisp, iconic taste of real Japanese literature that is surprisingly short."
+          "description": "One tiny act of mercy earns a notorious thief a single shimmering spider's thread reaching down from paradise. A crisp, iconic taste of real Japanese literature that is surprisingly short.",
+          "author": "芥川龍之介"
         },
         {
           "id": "aozora_gon",
@@ -496,7 +522,8 @@
           "type": "Classic",
           "directImport": true,
           "lengthLabel": "~15 min · Classic short story",
-          "description": "After a careless prank goes wrong, a mischievous little fox secretly brings gifts to make amends. Read in schools across Japan, it introduces slightly richer rural vocabulary with an unforgettable ending."
+          "description": "After a careless prank goes wrong, a mischievous little fox secretly brings gifts to make amends. Read in schools across Japan, it introduces slightly richer rural vocabulary with an unforgettable ending.",
+          "author": "新美南吉"
         },
         {
           "id": "aozora_mermaid",
@@ -507,7 +534,8 @@
           "type": "Dark Fairy Tale",
           "directImport": true,
           "lengthLabel": "~20 min · Novelette",
-          "description": "In a windswept northern port town, a mermaid entrusts her newborn daughter to a kind elderly candle-making couple. Atmospheric prose and emotional storytelling step up your narrative comprehension."
+          "description": "In a windswept northern port town, a mermaid entrusts her newborn daughter to a kind elderly candle-making couple. Atmospheric prose and emotional storytelling step up your narrative comprehension.",
+          "author": "小川未明"
         },
         {
           "id": "aozora_restaurant",
@@ -518,7 +546,8 @@
           "type": "Mystery",
           "directImport": true,
           "lengthLabel": "~20 min · Classic short story",
-          "description": "Lost in the mountains, two proud hunters stumble into an inviting Western restaurant with increasingly bizarre requests written on every door. Clever, suspenseful, and full of memorable onomatopoeia."
+          "description": "Lost in the mountains, two proud hunters stumble into an inviting Western restaurant with increasingly bizarre requests written on every door. Clever, suspenseful, and full of memorable onomatopoeia.",
+          "author": "宮沢賢治"
         }
       ]
     }
