@@ -1,5 +1,15 @@
 [
   {
+    "id": "aozora",
+    "title": "Aozora Bunko",
+    "subtitle": "Public-domain classics",
+    "url": "https://www.aozora.gr.jp/",
+    "icon": "BOOK",
+    "type": "Classics",
+    "lengthLabel": "17,000+ free classic works",
+    "description": "Japan's beloved digital library of timeless literature, fairy tales, and essays—from quick 5-minute fables to full novels."
+  },
+  {
     "id": "nhk_easy",
     "title": "NHK News Web Easy",
     "subtitle": "Daily learner news",
@@ -41,15 +51,37 @@
     "lengthLabel": "Short stories to multi-volume series",
     "description": "Modern free Japanese web novels with clean formatting and plenty of bite-sized completed short stories you can import chapter by chapter."
   },
+  
   {
-    "id": "aozora",
-    "title": "Aozora Bunko",
-    "subtitle": "Public-domain classics",
-    "url": "https://www.aozora.gr.jp/",
+    "id": "matcha_easy",
+    "title": "MATCHA Easy Japanese",
+    "subtitle": "Travel & culture articles",
+    "url": "https://matcha-jp.com/easy",
+    "icon": "NEWS",
+    "difficulty": "EASY",
+    "type": "Culture",
+    "lengthLabel": "3–5 min per article · Beginner-friendly",
+    "description": "Japanese travel, food, and culture articles written in simple Japanese with furigana—great for easing into everyday topics."
+  },
+  {
+    "id": "hukumusume",
+    "title": "Hukumusume Fairy Tale Collection",
+    "subtitle": "Traditional folk & fairy tales",
+    "url": "https://hukumusume.com/douwa/index_en.html",
+    "icon": "BOOK",
+    "type": "Folk Tales",
+    "lengthLabel": "Large archive of short tales · English index",
+    "description": "A large archive of traditional Japanese and world folk tales and fairy tales with English index navigation for learners."
+  },
+  {
+    "id": "wikisource_ja",
+    "title": "Japanese Wikisource",
+    "subtitle": "Public-domain library",
+    "url": "https://ja.wikisource.org/wiki/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8",
     "icon": "BOOK",
     "type": "Classics",
-    "lengthLabel": "17,000+ free classic works",
-    "description": "Japan's beloved digital library of timeless literature, fairy tales, and essays—from quick 5-minute fables to full novels."
+    "lengthLabel": "Public-domain literature & essays",
+    "description": "A free, community-maintained library of public-domain Japanese literature, historical documents, essays, and poetry."
   },
   {
     "id": "wikipedia_ja",
