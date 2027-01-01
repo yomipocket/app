@@ -1,213 +1,112 @@
 {
-  "catalogVersion": 4,
+  "schemaVersion": 1,
   "updatedAt": "2026-12-31",
-  "directoryUrl": "",
-  "threads": [
+  "tracks": [
     {
       "id": "getting_into",
       "title": "Getting Into",
       "subtitle": "Approachable stories and quick wins to build your first reading habit.",
       "shortLabel": "Getting Into",
-      "tone": "calm"
+      "tone": "calm",
+      "stories": [
+        {
+          "id": "aozora_mittens",
+          "title": "手袋を買いに · Buying Mittens",
+          "subtitle": "Niimi Nankichi · Aozora Bunko",
+          "url": "https://www.aozora.gr.jp/cards/000121/files/637_13341.html",
+          "difficulty": "EASY",
+          "type": "Fairy Tale",
+          "directImport": true,
+          "lengthLabel": "~10 min · Short story",
+          "description": "A young fox ventures into a snowy town for the very first time to buy warm winter mittens. Gentle dialogue and cozy winter imagery make this one of the warmest first reads in Japanese."
+        },
+        {
+          "id": "aozora_moonlit_glasses",
+          "title": "月夜とめがね · Moonlit Night and Glasses",
+          "subtitle": "Ogawa Mimei · Aozora Bunko",
+          "url": "https://www.aozora.gr.jp/cards/001475/files/54404_46246.html",
+          "difficulty": "EASY",
+          "type": "Fairy Tale",
+          "directImport": true,
+          "lengthLabel": "~8 min · Fairy tale",
+          "description": "On a quiet moonlit evening, an old woman buys a pair of glasses from a curious peddler—and suddenly sees a magical visitor at her door. Short, poetic sentences that feel rewarding to finish in one sitting."
+        },
+        {
+          "id": "syosetu_kuma_bear",
+          "title": "くまクマ熊ベアー · Kuma Kuma Kuma Bear",
+          "subtitle": "Shosetsuka ni Narou",
+          "url": "https://ncode.syosetu.com/n4185ci/",
+          "difficulty": "EASY",
+          "type": "Fantasy",
+          "directImport": false,
+          "lengthLabel": "Long web novel · Episodic chapters",
+          "description": "A lighthearted fantasy about a teen gamer exploring another world in comically overpowered bear gear. Casual everyday phrasing and short bite-sized chapters make it great for building reading stamina."
+        },
+        {
+          "id": "kakuyomu_slow_life",
+          "title": "絶対に目立たずにスローライフを送りたい俺…",
+          "subtitle": "Kakuyomu · Completed series",
+          "url": "https://kakuyomu.jp/works/16818093086174359082/episodes/16818093086193899056",
+          "difficulty": "EASY",
+          "type": "Fantasy Comedy",
+          "directImport": true,
+          "lengthLabel": "6 chapters · Complete short series",
+          "description": "A breezy comedy about someone trying desperately to stay unnoticed in another world—with hilarious results. Because it wraps up in just 6 chapters, finishing the whole series feels super achievable."
+        }
+      ]
     },
     {
       "id": "building_proficiency",
       "title": "Building Proficiency",
       "subtitle": "Richer classics and deeper scenes to grow stamina and vocabulary.",
       "shortLabel": "Proficiency",
-      "tone": "warm"
-    }
-  ],
-  "items": [
-    {
-      "id": "aozora_mittens",
-      "title": "手袋を買いに · Buying Mittens",
-      "subtitle": "Niimi Nankichi · Aozora Bunko",
-      "url": "https://www.aozora.gr.jp/cards/000121/files/637_13341.html",
-      "icon": "BOOK",
-      "difficulty": "EASY",
-      "track": "getting_into",
-      "type": "Fairy Tale",
-      "category": "STORY",
-      "directImport": true,
-      "lengthLabel": "~10 min · Short story",
-      "description": "A young fox ventures into a snowy town for the very first time to buy warm winter mittens. Gentle dialogue and cozy winter imagery make this one of the warmest first reads in Japanese.",
-      "starterPick": true
-    },
-    {
-      "id": "aozora_moonlit_glasses",
-      "title": "月夜とめがね · Moonlit Night and Glasses",
-      "subtitle": "Ogawa Mimei · Aozora Bunko",
-      "url": "https://www.aozora.gr.jp/cards/001475/files/54404_46246.html",
-      "icon": "BOOK",
-      "difficulty": "EASY",
-      "track": "getting_into",
-      "type": "Fairy Tale",
-      "category": "STORY",
-      "directImport": true,
-      "lengthLabel": "~8 min · Fairy tale",
-      "description": "On a quiet moonlit evening, an old woman buys a pair of glasses from a curious peddler—and suddenly sees a magical visitor at her door. Short, poetic sentences that feel rewarding to finish in one sitting.",
-      "starterPick": true
-    },
-    {
-      "id": "syosetu_kuma_bear",
-      "title": "くまクマ熊ベアー · Kuma Kuma Kuma Bear",
-      "subtitle": "Shosetsuka ni Narou",
-      "url": "https://ncode.syosetu.com/n4185ci/",
-      "icon": "BOOK",
-      "difficulty": "EASY",
-      "track": "getting_into",
-      "type": "Fantasy",
-      "category": "STORY",
-      "directImport": false,
-      "lengthLabel": "Long web novel · Episodic chapters",
-      "description": "A lighthearted fantasy about a teen gamer exploring another world in comically overpowered bear gear. Casual everyday phrasing and short bite-sized chapters make it great for building reading stamina.",
-      "starterPick": true
-    },
-    {
-      "id": "kakuyomu_slow_life",
-      "title": "絶対に目立たずにスローライフを送りたい俺…",
-      "subtitle": "Kakuyomu · Completed series",
-      "url": "https://kakuyomu.jp/works/16818093086174359082/episodes/16818093086193899056",
-      "icon": "BOOK",
-      "difficulty": "EASY",
-      "track": "getting_into",
-      "type": "Fantasy Comedy",
-      "category": "STORY",
-      "directImport": true,
-      "lengthLabel": "6 chapters · Complete short series",
-      "description": "A breezy comedy about someone trying desperately to stay unnoticed in another world—with hilarious results. Because it wraps up in just 6 chapters, finishing the whole series feels super achievable.",
-      "starterPick": true
-    },
-    {
-      "id": "aozora_gon",
-      "title": "ごん狐 · Gon the Little Fox",
-      "subtitle": "Niimi Nankichi · Aozora Bunko",
-      "url": "https://www.aozora.gr.jp/cards/000121/files/628_14895.html",
-      "icon": "BOOK",
-      "difficulty": "MEDIUM",
-      "track": "building_proficiency",
-      "type": "Classic",
-      "category": "STORY",
-      "directImport": true,
-      "lengthLabel": "~15 min · Classic short story",
-      "description": "After a careless prank goes wrong, a mischievous little fox secretly brings gifts to make amends. Read in schools across Japan, it introduces slightly richer rural vocabulary with an unforgettable ending.",
-      "starterPick": true
-    },
-    {
-      "id": "aozora_spider",
-      "title": "蜘蛛の糸 · The Spider's Thread",
-      "subtitle": "Akutagawa Ryunosuke · Aozora Bunko",
-      "url": "https://www.aozora.gr.jp/cards/000879/files/92_14545.html",
-      "icon": "BOOK",
-      "difficulty": "MEDIUM",
-      "track": "building_proficiency",
-      "type": "Classic",
-      "category": "STORY",
-      "directImport": true,
-      "lengthLabel": "~12 min · Literary classic",
-      "description": "One tiny act of mercy earns a notorious thief a single shimmering spider's thread reaching down from paradise. A crisp, iconic taste of real Japanese literature that is surprisingly short.",
-      "starterPick": true
-    },
-    {
-      "id": "aozora_mermaid",
-      "title": "赤いろうそくと人魚 · The Red Candles and the Mermaid",
-      "subtitle": "Ogawa Mimei · Aozora Bunko",
-      "url": "https://www.aozora.gr.jp/cards/001475/files/51005_46224.html",
-      "icon": "BOOK",
-      "difficulty": "MEDIUM",
-      "track": "building_proficiency",
-      "type": "Dark Fairy Tale",
-      "category": "STORY",
-      "directImport": true,
-      "lengthLabel": "~20 min · Novelette",
-      "description": "In a windswept northern port town, a mermaid entrusts her newborn daughter to a kind elderly candle-making couple. Atmospheric prose and emotional storytelling step up your narrative comprehension.",
-      "starterPick": true
-    },
-    {
-      "id": "aozora_restaurant",
-      "title": "注文の多い料理店 · The Restaurant of Many Orders",
-      "subtitle": "Miyazawa Kenji · Aozora Bunko",
-      "url": "https://www.aozora.gr.jp/cards/000081/files/43754_17659.html",
-      "icon": "BOOK",
-      "difficulty": "MEDIUM",
-      "track": "building_proficiency",
-      "type": "Mystery",
-      "category": "STORY",
-      "directImport": true,
-      "lengthLabel": "~20 min · Classic short story",
-      "description": "Lost in the mountains, two proud hunters stumble into an inviting Western restaurant with increasingly bizarre requests written on every door. Clever, suspenseful, and full of memorable onomatopoeia.",
-      "starterPick": true
-    },
-    {
-      "id": "nhk_easy",
-      "title": "NHK News Web Easy",
-      "subtitle": "Daily learner news",
-      "url": "https://www3.nhk.or.jp/news/easy/",
-      "icon": "NEWS",
-      "difficulty": "EASY",
-      "type": "News",
-      "category": "WEBSITE",
-      "lengthLabel": "2–4 min per article · Daily updates",
-      "description": "Real Japanese news rewritten with simpler grammar and vocabulary, updated every weekday—ideal for a quick daily reading win.",
-      "starterPick": true
-    },
-    {
-      "id": "simple_nihongo",
-      "title": "Simple Nihongo",
-      "subtitle": "Level-selectable news",
-      "url": "https://simplenihongo.com/article.php?id=96&level=beginner&lang=en",
-      "icon": "NEWS",
-      "difficulty": "EASY",
-      "type": "News",
-      "category": "WEBSITE",
-      "lengthLabel": "3–5 min per article · Adjustable level",
-      "description": "Easy news articles where you can toggle your reading difficulty right on the page whenever you want an extra challenge.",
-      "starterPick": true
-    },
-    {
-      "id": "syosetu",
-      "title": "Shosetsuka ni Narou",
-      "subtitle": "Web novel library",
-      "url": "https://syosetu.com/",
-      "icon": "GLOBE",
-      "type": "Web Novels",
-      "category": "WEBSITE",
-      "lengthLabel": "Thousands of free web novels",
-      "description": "Japan's largest hub of free user-written fiction across fantasy, slice-of-life, mystery, and sci-fi—many adapted into anime and light novels."
-    },
-    {
-      "id": "kakuyomu",
-      "title": "Kakuyomu",
-      "subtitle": "Free novels & short fiction",
-      "url": "https://kakuyomu.jp",
-      "icon": "GLOBE",
-      "type": "Web Novels",
-      "category": "WEBSITE",
-      "lengthLabel": "Short stories to multi-volume series",
-      "description": "Modern free Japanese web novels with clean formatting and plenty of bite-sized completed short stories you can import chapter by chapter."
-    },
-    {
-      "id": "aozora",
-      "title": "Aozora Bunko",
-      "subtitle": "Public-domain classics",
-      "url": "https://www.aozora.gr.jp/",
-      "icon": "BOOK",
-      "type": "Classics",
-      "category": "WEBSITE",
-      "lengthLabel": "17,000+ free classic works",
-      "description": "Japan's beloved digital library of timeless literature, fairy tales, and essays—from quick 5-minute fables to full novels."
-    },
-    {
-      "id": "wikipedia_ja",
-      "title": "Wikipedia (Japanese)",
-      "subtitle": "Encyclopedia articles",
-      "url": "https://ja.wikipedia.org/",
-      "icon": "GLOBE",
-      "type": "Encyclopedia",
-      "category": "WEBSITE",
-      "lengthLabel": "Unlimited non-fiction articles",
-      "description": "Look up topics you already love—hobbies, games, history, or food—so context helps you read natural Japanese effortlessly."
+      "tone": "warm",
+      "stories": [
+        {
+          "id": "aozora_gon",
+          "title": "ごん狐 · Gon the Little Fox",
+          "subtitle": "Niimi Nankichi · Aozora Bunko",
+          "url": "https://www.aozora.gr.jp/cards/000121/files/628_14895.html",
+          "difficulty": "MEDIUM",
+          "type": "Classic",
+          "directImport": true,
+          "lengthLabel": "~15 min · Classic short story",
+          "description": "After a careless prank goes wrong, a mischievous little fox secretly brings gifts to make amends. Read in schools across Japan, it introduces slightly richer rural vocabulary with an unforgettable ending."
+        },
+        {
+          "id": "aozora_spider",
+          "title": "蜘蛛の糸 · The Spider's Thread",
+          "subtitle": "Akutagawa Ryunosuke · Aozora Bunko",
+          "url": "https://www.aozora.gr.jp/cards/000879/files/92_14545.html",
+          "difficulty": "MEDIUM",
+          "type": "Classic",
+          "directImport": true,
+          "lengthLabel": "~12 min · Literary classic",
+          "description": "One tiny act of mercy earns a notorious thief a single shimmering spider's thread reaching down from paradise. A crisp, iconic taste of real Japanese literature that is surprisingly short."
+        },
+        {
+          "id": "aozora_mermaid",
+          "title": "赤いろうそくと人魚 · The Red Candles and the Mermaid",
+          "subtitle": "Ogawa Mimei · Aozora Bunko",
+          "url": "https://www.aozora.gr.jp/cards/001475/files/51005_46224.html",
+          "difficulty": "MEDIUM",
+          "type": "Dark Fairy Tale",
+          "directImport": true,
+          "lengthLabel": "~20 min · Novelette",
+          "description": "In a windswept northern port town, a mermaid entrusts her newborn daughter to a kind elderly candle-making couple. Atmospheric prose and emotional storytelling step up your narrative comprehension."
+        },
+        {
+          "id": "aozora_restaurant",
+          "title": "注文の多い料理店 · The Restaurant of Many Orders",
+          "subtitle": "Miyazawa Kenji · Aozora Bunko",
+          "url": "https://www.aozora.gr.jp/cards/000081/files/43754_17659.html",
+          "difficulty": "MEDIUM",
+          "type": "Mystery",
+          "directImport": true,
+          "lengthLabel": "~20 min · Classic short story",
+          "description": "Lost in the mountains, two proud hunters stumble into an inviting Western restaurant with increasingly bizarre requests written on every door. Clever, suspenseful, and full of memorable onomatopoeia."
+        }
+      ]
     }
   ]
 }
