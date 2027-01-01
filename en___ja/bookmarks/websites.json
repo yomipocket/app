@@ -60,5 +60,15 @@
     "type": "Encyclopedia",
     "lengthLabel": "Unlimited non-fiction articles",
     "description": "Look up topics you already love—hobbies, games, history, or food—so context helps you read natural Japanese effortlessly."
+  },
+  {
+    "id": "gutenberg",
+    "title": "Project Gutenberg",
+    "subtitle": "Free online books in epub format",
+    "url": "https://www.gutenberg.org/browse/languages/ja",
+    "icon": "GLOBE",
+    "type": "Classics",
+    "lengthLabel": "~30 classic works",
+    "description": "Find classic books in epub format"
   }
 ]
