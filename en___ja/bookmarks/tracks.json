@@ -3,6 +3,75 @@
   "updatedAt": "2026-12-31",
   "tracks": [
     {
+      "id": "n5_originals",
+      "title": "JLPT N5 Originals",
+      "subtitle": "Original beginner stories written in gentle N5 Japanese, growing steadily in length.",
+      "shortLabel": "N5 Stories",
+      "tone": "accent",
+      "stories": [
+        {
+          "id": "n5_the_3_o_clock_letter",
+          "title": "三じのてがみ · The 3 O'Clock Letter",
+          "subtitle": "JLPT N5 · Original Graded Story",
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_3_o_clock_letter.json",
+          "format": "json",
+          "difficulty": "EASY",
+          "type": "Mystery",
+          "directImport": true,
+          "lengthLabel": "~2 min · Short story",
+          "description": "An unsigned note in a locked room leads Hana into an afternoon mystery."
+        },
+        {
+          "id": "n5_the_tea_shop_of_the_moon",
+          "title": "月のお茶や · The Tea Shop of the Moon",
+          "subtitle": "JLPT N5 · Original Graded Story",
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_tea_shop_of_the_moon.json",
+          "format": "json",
+          "difficulty": "EASY",
+          "type": "Magical Folklore",
+          "directImport": true,
+          "lengthLabel": "~4 min · Short story",
+          "description": "Under a full moon, a glowing tea shop appears behind the old shrine."
+        },
+        {
+          "id": "n5_unit_7_s_friend",
+          "title": "七ごうのともだち · Unit 7's Friend",
+          "subtitle": "JLPT N5 · Original Graded Story",
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/unit_7_s_friend.json",
+          "format": "json",
+          "difficulty": "EASY",
+          "type": "Light Sci-Fi",
+          "directImport": true,
+          "lengthLabel": "~5 min · Short story",
+          "description": "A small cleaning robot finds something upstairs that changes its quiet nightly routine."
+        },
+        {
+          "id": "n5_the_11_pm_train",
+          "title": "よる十一じのでんしゃ · The 11 PM Train",
+          "subtitle": "JLPT N5 · Original Graded Story",
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_11_pm_train.json",
+          "format": "json",
+          "difficulty": "EASY",
+          "type": "Suspense",
+          "directImport": true,
+          "lengthLabel": "~7 min · Short story",
+          "description": "A sleeping commuter wakes up alone at a dark, nameless, frozen train station."
+        },
+        {
+          "id": "n5_the_old_map_and_the_sea_stone",
+          "title": "ふるいちずと海のいし · The Old Map and the Sea Stone",
+          "subtitle": "JLPT N5 · Original Graded Story",
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_old_map_and_the_sea_stone.json",
+          "format": "json",
+          "difficulty": "EASY",
+          "type": "Adventure",
+          "directImport": true,
+          "lengthLabel": "~10 min · Short story",
+          "description": "Two siblings follow a faded family map toward a hidden seaside treasure."
+        }
+      ]
+    },
+    {
       "id": "getting_into",
       "title": "Getting Into",
       "subtitle": "Approachable stories and quick wins to build your first reading habit.",
@@ -107,6 +176,75 @@
           "description": "Lost in the mountains, two proud hunters stumble into an inviting Western restaurant with increasingly bizarre requests written on every door. Clever, suspenseful, and full of memorable onomatopoeia."
         }
       ]
+    },
+    {
+  "id": "n4_originals",
+  "title": "JLPT N4 Originals",
+  "subtitle": "Longer original mysteries and folklore written in natural N4 Japanese.",
+  "shortLabel": "N4 Stories",
+  "tone": "calm",
+  "stories": [
+    {
+      "id": "n4_five_minutes_in_the_dark",
+      "title": "五分間の停電 · Five Minutes in the Dark",
+      "subtitle": "JLPT N4 · Original Graded Story",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/five_minutes_in_the_dark.json",
+      "format": "json",
+      "difficulty": "EASY",
+      "type": "Detective / Whodunit Mystery",
+      "directImport": true,
+      "lengthLabel": "~4 min · Short story",
+      "description": "During a sudden five-minute blackout, a priceless stone vanishes inside a locked room."
+    },
+    {
+      "id": "n4_the_crow_s_promise_at_night",
+      "title": "夜のカラスと約束 · The Crow's Promise at Night",
+      "subtitle": "JLPT N4 · Original Graded Story",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_crow_s_promise_at_night.json",
+      "format": "json",
+      "difficulty": "EASY",
+      "type": "Supernatural / Folklore Twist",
+      "directImport": true,
+      "lengthLabel": "~7 min · Short story",
+      "description": "Perched above a quiet village, one mountain crow watches a secret promise unfold."
+    },
+    {
+      "id": "n4_the_third_tuesday",
+      "title": "三回目の火曜日 · The Third Tuesday",
+      "subtitle": "JLPT N4 · Original Graded Story",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_third_tuesday.json",
+      "format": "json",
+      "difficulty": "EASY",
+      "type": "Sci-Fi / Time-Loop Mystery",
+      "directImport": true,
+      "lengthLabel": "~10 min · Short story",
+      "description": "One man keeps reliving Tuesday morning, until a stranger reveals who broke time."
+    },
+    {
+      "id": "n4_the_building_without_a_fourth_floor",
+      "title": "四階のないビル · The Building Without a Fourth Floor",
+      "subtitle": "JLPT N4 · Original Graded Story",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_building_without_a_fourth_floor.json",
+      "format": "json",
+      "difficulty": "EASY",
+      "type": "Psychological Suspense / Strange Building",
+      "directImport": true,
+      "lengthLabel": "~12 min · Short story",
+      "description": "Hired to deliver one sealed box, I discover a hidden floor between three and five."
+    },
+    {
+      "id": "n4_the_record_of_the_snow_mountain",
+      "title": "雪山の記録 · The Record of the Snow Mountain",
+      "subtitle": "JLPT N4 · Original Graded Story",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/the_record_of_the_snow_mountain.json",
+      "format": "json",
+      "difficulty": "EASY",
+      "type": "Expedition / Historical Adventure",
+      "directImport": true,
+      "lengthLabel": "~16 min · Novelette",
+      "description": "Three climbers brave a deadly blizzard searching for a vanished expedition's final secret."
     }
+  ]
+}
   ]
 }
