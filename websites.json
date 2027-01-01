@@ -1,0 +1,64 @@
+[
+  {
+    "id": "nhk_easy",
+    "title": "NHK News Web Easy",
+    "subtitle": "Daily learner news",
+    "url": "https://www3.nhk.or.jp/news/easy/",
+    "icon": "NEWS",
+    "difficulty": "EASY",
+    "type": "News",
+    "lengthLabel": "2–4 min per article · Daily updates",
+    "description": "Real Japanese news rewritten with simpler grammar and vocabulary, updated every weekday—ideal for a quick daily reading win."
+  },
+  {
+    "id": "simple_nihongo",
+    "title": "Simple Nihongo",
+    "subtitle": "Level-selectable news",
+    "url": "https://simplenihongo.com/article.php?id=96&level=beginner&lang=en",
+    "icon": "NEWS",
+    "difficulty": "EASY",
+    "type": "News",
+    "lengthLabel": "3–5 min per article · Adjustable level",
+    "description": "Easy news articles where you can toggle your reading difficulty right on the page whenever you want an extra challenge."
+  },
+  {
+    "id": "syosetu",
+    "title": "Shosetsuka ni Narou",
+    "subtitle": "Web novel library",
+    "url": "https://syosetu.com/",
+    "icon": "GLOBE",
+    "type": "Web Novels",
+    "lengthLabel": "Thousands of free web novels",
+    "description": "Japan's largest hub of free user-written fiction across fantasy, slice-of-life, mystery, and sci-fi—many adapted into anime and light novels."
+  },
+  {
+    "id": "kakuyomu",
+    "title": "Kakuyomu",
+    "subtitle": "Free novels & short fiction",
+    "url": "https://kakuyomu.jp",
+    "icon": "GLOBE",
+    "type": "Web Novels",
+    "lengthLabel": "Short stories to multi-volume series",
+    "description": "Modern free Japanese web novels with clean formatting and plenty of bite-sized completed short stories you can import chapter by chapter."
+  },
+  {
+    "id": "aozora",
+    "title": "Aozora Bunko",
+    "subtitle": "Public-domain classics",
+    "url": "https://www.aozora.gr.jp/",
+    "icon": "BOOK",
+    "type": "Classics",
+    "lengthLabel": "17,000+ free classic works",
+    "description": "Japan's beloved digital library of timeless literature, fairy tales, and essays—from quick 5-minute fables to full novels."
+  },
+  {
+    "id": "wikipedia_ja",
+    "title": "Wikipedia (Japanese)",
+    "subtitle": "Encyclopedia articles",
+    "url": "https://ja.wikipedia.org/",
+    "icon": "GLOBE",
+    "type": "Encyclopedia",
+    "lengthLabel": "Unlimited non-fiction articles",
+    "description": "Look up topics you already love—hobbies, games, history, or food—so context helps you read natural Japanese effortlessly."
+  }
+]
