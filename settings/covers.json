@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "web": "https://raw.githubusercontent.com/yomipocket/app/main/assets/covers/generic_web.png",
+  "epub": "https://raw.githubusercontent.com/yomipocket/app/main/assets/covers/generic_epub.png",
+  "scan": "https://raw.githubusercontent.com/yomipocket/app/main/assets/covers/generic_scan.png"
+}
