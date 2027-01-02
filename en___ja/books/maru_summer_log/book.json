@@ -15,6 +15,7 @@
       "id": "maru_summer_ch01",
       "title_ja": "海と山の家、僕の大仕事",
       "title_en": "The House by the Sea and Mountains, My Big Job",
+      "description": "Arriving at Grandma's seaside house for summer vacation, self-appointed security captain Maru vows to guard two prized watermelons after spotting a cool black cat on the stone wall.",
       "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch01.json",
       "version": 1
     },
@@ -22,6 +23,7 @@
       "id": "maru_summer_ch02",
       "title_ja": "海のカニと、僕のまじめな戦争",
       "title_en": "The Beach Crabs and My Serious War",
+      "description": "Maru's first trip to the beach goes sideways when he discovers the ocean is too salty to drink and squares off in a tense standoff with three side-stepping crabs.",
       "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch02.json",
       "version": 1
     },
@@ -29,6 +31,7 @@
       "id": "maru_summer_ch03",
       "title_ja": "赤いバイクの怪しい男",
       "title_en": "The Suspicious Man on the Red Bike",
+      "description": "Convinced the daily mailman on a red motorbike is plotting against Grandma's mailbox, Maru stands guard at the gate and earns a buttery biscuit for his 'victory.'",
       "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch03.json",
       "version": 1
     },
@@ -36,6 +39,7 @@
       "id": "maru_summer_ch04",
       "title_ja": "山の猫ボス、クロとの交渉",
       "title_en": "Negotiations with Kuro, the Mountain Cat Boss",
+      "description": "With the humans away, Maru attempts formal diplomacy with Kuro, the mountain cat boss, by offering a cucumber trade—only to be completely ignored.",
       "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch04.json",
       "version": 1
     },
@@ -43,6 +47,7 @@
       "id": "maru_summer_ch05",
       "title_ja": "夏の雷と、掃除機の親戚",
       "title_en": "The Summer Thunderstorm and the Vacuum's Cousin",
+      "description": "When a sudden summer thunderstorm rolls in, Maru bravely executes a 'tactical retreat' under the low table to guard Kenta's slipper from the sky's angry vacuum cleaner.",
       "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch05.json",
       "version": 1
     },
@@ -50,6 +55,7 @@
       "id": "maru_summer_ch06",
       "title_ja": "セミ捕り大作戦と、大失敗",
       "title_en": "Operation Cicada Catch and Total Disaster",
+      "description": "Maru joins Kenta in the woods to catch loud cicadas and reclaim his honor, ending up face-first in the mud with a buzzing cicada perched right on his nose.",
       "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch06.json",
       "version": 1
     },
@@ -57,6 +63,7 @@
       "id": "maru_summer_ch07",
       "title_ja": "夜のスイカ守り、秘密の見張り",
       "title_en": "Nighttime Watermelon Stakeout",
+      "description": "During a midnight stakeout over the watermelon patch, Maru ambushes a windblown pumpkin leaf—only to share a quiet, firefly-lit moment with Kuro.",
       "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch07.json",
       "version": 1
     },
@@ -64,6 +71,7 @@
       "id": "maru_summer_ch08",
       "title_ja": "お風呂の裏切りと、白い泡のモンスター",
       "title_en": "Bath Time Betrayal and the White Foam Monster",
+      "description": "Lured by the promise of a fun outing, Maru suffers the ultimate betrayal when he's ambushed by Grandma's bath, the White Foam Monster, and a roaring hair dryer.",
       "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch08.json",
       "version": 1
     },
@@ -71,6 +79,7 @@
       "id": "maru_summer_ch09",
       "title_ja": "山道ハイキングと、白い煙の謎",
       "title_en": "The Mountain Trail Hike and the Mystery of the White Steam",
+      "description": "A hike behind the village leads Maru to sulfurous white steam he mistakes for a dragon's kitchen, before discovering a warm hot-spring footbath and a tasty egg snack.",
       "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch09.json",
       "version": 1
     },
@@ -78,8 +87,10 @@
       "id": "maru_summer_ch10",
       "title_ja": "夏祭りの花火と、焼き鳥の休戦",
       "title_en": "Summer Festival Fireworks and the Yakitori Truce",
+      "description": "At the village summer festival, Maru stands brave beneath the booming fireworks and shares a peaceful yakitori truce with Kuro beside the shrine.",
       "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch10.json",
       "version": 1
     }
   ]
 }
+
