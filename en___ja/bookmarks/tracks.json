@@ -72,6 +72,78 @@
       ]
     },
     {
+      "id": "maru_summer_log",
+      "trackType": "single_book",
+      "bookTitle": "海と山の夏、まるの警備日誌",
+      "bookTitleEn": "Summer by the Sea and Mountains: Maru's Security Log",
+      "title": "海と山の夏、まるの警備日誌",
+      "subtitle": "A 10-chapter comedic summer novel from a proud dog's POV — guarding Grandma's watermelons from a cool mountain cat.",
+      "shortLabel": "まるの警備日誌",
+      "tone": "warm",
+      "author": "YomiPocket Original",
+      "level": "N5-N4",
+      "type": "Comedy",
+      "version": 1,
+      "chapters": [
+        {
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/maru_summer/maru_summer_ch01.json",
+          "id": "maru_summer_ch01",
+          "title_ja": "海と山の家、僕の大仕事",
+          "title_en": "The House by the Sea and Mountains, My Big Job",
+          "format": "json",
+          "level": "N5",
+          "difficulty": "EASY",
+          "lengthLabel": "~15 min · 1,864 chars",
+          "description": "Maru arrives at Grandma's house between the sea and mountains, resents his name meaning 'Round,' inspects the kitchen, and spots a mysterious black shadow eyeing Grandma's prized watermelons.",
+          "icon": "BOOK",
+          "directImport": true,
+          "version": 1
+        },
+        {
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/maru_summer/maru_summer_ch02.json",
+          "id": "maru_summer_ch02",
+          "title_ja": "海のカニと、僕のまじめな戦争",
+          "title_en": "The Beach Crabs and My Serious War",
+          "format": "json",
+          "level": "N5",
+          "difficulty": "EASY",
+          "lengthLabel": "~15 min · 1,897 chars",
+          "description": "On his first beach trip, Maru discovers the ocean is a giant betrayed bowl of salty water and loses a dead-serious staredown against three tiny crabs walking sideways.",
+          "icon": "BOOK",
+          "directImport": true,
+          "version": 1
+        },
+        {
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/maru_summer/maru_summer_ch03.json",
+          "id": "maru_summer_ch03",
+          "title_ja": "赤いバイクの怪しい男",
+          "title_en": "The Suspicious Man on the Red Bike",
+          "format": "json",
+          "level": "N5",
+          "difficulty": "EASY",
+          "lengthLabel": "~17 min · 2,076 chars",
+          "description": "Convinced the mailman on his red motorbike is trying to ruin Grandma's mailbox by stuffing paper inside it, Maru mounts a heroic bark defense and interprets a snack from Kenta as a medal of honor.",
+          "icon": "BOOK",
+          "directImport": true,
+          "version": 1
+        },
+        {
+          "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/maru_summer/maru_summer_ch04.json",
+          "id": "maru_summer_ch04",
+          "title_ja": "山の猫ボス、クロとの交渉",
+          "title_en": "Negotiations with Kuro, the Mountain Cat Boss",
+          "format": "json",
+          "level": "N5",
+          "difficulty": "EASY",
+          "lengthLabel": "~16 min · 2,026 chars",
+          "description": "Maru finally confronts the suave black mountain cat, Kuro, on the garden stone wall and attempts a dignified diplomatic negotiation—only to be completely ignored while Kuro gracefully washes one paw.",
+          "icon": "BOOK",
+          "directImport": true,
+          "version": 1
+       }
+     ]
+   },
+    {
       "id": "micro_fables",
       "title": "Micro Fables",
       "subtitle": "Very short, imaginative Aozora tales bridging gentle N5 stories into real literature.",
