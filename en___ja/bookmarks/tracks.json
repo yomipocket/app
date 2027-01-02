@@ -140,7 +140,91 @@
           "icon": "BOOK",
           "directImport": true,
           "version": 1
-       }
+       },
+    {
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/maru_summer/maru_summer_ch05.json",
+      "id": "maru_summer_ch05",
+      "title_ja": "夏の雷と、掃除機の親戚",
+      "title_en": "The Summer Thunderstorm and the Vacuum's Cousin",
+      "format": "json",
+      "level": "N5+",
+      "difficulty": "EASY",
+      "lengthLabel": "~17 min · 2,130 chars",
+      "description": "A sudden summer thunderstorm rolls in off the mountains, convincing Maru that the sky has hired the giant vacuum cleaner's angry cousin—leading to a 'tactical retreat' under Grandma's low table.",
+      "icon": "BOOK",
+      "directImport": true,
+      "version": 1
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/maru_summer/maru_summer_ch06.json",
+      "id": "maru_summer_ch06",
+      "title_ja": "セミ捕り大作戦と、大失敗",
+      "title_en": "Operation Cicada Catch and Total Disaster",
+      "format": "json",
+      "level": "N5+",
+      "difficulty": "EASY",
+      "lengthLabel": "~16 min · 2,024 chars",
+      "description": "Annoyed by screaming cicadas mocking him from the mountain-edge trees, Maru joins Kenta's bug-catching trip with a butterfly net—only to faceplant in mud and get yelled at by a cicada on his own nose.",
+      "icon": "BOOK",
+      "directImport": true,
+      "version": 1
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/maru_summer/maru_summer_ch07.json",
+      "id": "maru_summer_ch07",
+      "title_ja": "夜のスイカ守り、秘密の見張り",
+      "title_en": "Nighttime Watermelon Stakeout",
+      "format": "json",
+      "level": "N5+",
+      "difficulty": "EASY",
+      "lengthLabel": "~16 min · 2,036 chars",
+      "description": "Maru executes a midnight stakeout behind Grandma's watering can to stop Kuro from stealing the watermelons, battles sleepiness and a drifting leaf, and discovers Kuro calmly watching a firefly instead.",
+      "icon": "BOOK",
+      "directImport": true,
+      "version": 1
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/maru_summer/maru_summer_ch08.json",
+      "id": "maru_summer_ch08",
+      "title_ja": "お風呂の裏切りと、白い泡のモンスター",
+      "title_en": "Bath Time Betrayal and the White Foam Monster",
+      "format": "json",
+      "level": "N5+/N4",
+      "difficulty": "EASY",
+      "lengthLabel": "~16 min · 2,020 chars",
+      "description": "After days of mud and garden patrols, Maru falls for Kenta's promise of a fun drive/treat and is ambushed by the White Foam Monster (shampoo), emerging half his size before tearing through the hallway in post-bath zoomies.",
+      "icon": "BOOK",
+      "directImport": true,
+      "version": 1
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/maru_summer/maru_summer_ch09.json",
+      "id": "maru_summer_ch09",
+      "title_ja": "山道ハイキングと、白い煙の謎",
+      "title_en": "The Mountain Trail Hike and the Mystery of the White Steam",
+      "format": "json",
+      "level": "N4",
+      "difficulty": "EASY",
+      "lengthLabel": "~17 min · 2,132 chars",
+      "description": "During a hike up the trail behind the village, Maru detects a weird sulfur smell and white steam rising from the rocks, convincing himself a mountain dragon is cooking breakfast—until he discovers a hot spring and earns a bit of boiled egg.",
+      "icon": "BOOK",
+      "directImport": true,
+      "version": 1
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/stories/maru_summer/maru_summer_ch10.json",
+      "id": "maru_summer_ch10",
+      "title_ja": "夏祭りの花火と、焼き鳥の休戦",
+      "title_en": "Summer Festival Fireworks and the Yakitori Truce",
+      "format": "json",
+      "level": "N4",
+      "difficulty": "EASY",
+      "lengthLabel": "~16 min · 2,004 chars",
+      "description": "At the village shrine's summer festival, Grandma shares her prized watermelon, Maru stands brave against the booming fireworks, and he and Kuro silently call a dignified truce over two plain pieces of grilled chicken dropped beneath a stall.",
+      "icon": "BOOK",
+      "directImport": true,
+      "version": 1
+    }
      ]
    },
     {
