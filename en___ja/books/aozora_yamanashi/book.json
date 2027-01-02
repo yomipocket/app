@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_yamanashi",
+  "title_ja": "やまなし",
+  "title_en": "Wild Pear",
+  "author": "宮沢賢治",
+  "level": "N3-N2",
+  "type": "Classic",
+  "difficulty": "MEDIUM",
+  "description": "Seen through two lantern slides in May and December, a pair of young crabs watch light, bubbles, and a fallen wild pear drift through their stream. Short in length, yet rich in sensory imagery and playful sound words.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_yamanashi/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_yamanashi_ch01",
+      "title_ja": "やまなし",
+      "title_en": "Wild Pear",
+      "url": "https://www.aozora.gr.jp/cards/000081/files/46605_31178.html",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_two_frogs",
+  "title_ja": "二ひきの蛙",
+  "title_en": "The Two Frogs",
+  "author": "新美南吉",
+  "level": "N4-N3",
+  "type": "Fable",
+  "difficulty": "EASY",
+  "description": "Two rival frogs promise to settle a quarrel after winter hibernation, only to see each other differently in spring.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_two_frogs/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_two_frogs_ch01",
+      "title_ja": "二ひきの蛙",
+      "title_en": "The Two Frogs",
+      "url": "https://www.aozora.gr.jp/cards/000121/files/4718_13223.html",
+      "version": 1
+    }
+  ]
+}

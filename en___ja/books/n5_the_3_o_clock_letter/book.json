@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "n5_the_3_o_clock_letter",
+  "title_ja": "三じのてがみ",
+  "title_en": "The 3 O'Clock Letter",
+  "author": "YomiPocket Original",
+  "level": "N5",
+  "type": "Mystery",
+  "difficulty": "EASY",
+  "description": "An unsigned note in a locked room leads Hana into an afternoon mystery.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n5_the_3_o_clock_letter/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "n5_the_3_o_clock_letter_ch01",
+      "title_ja": "三じのてがみ",
+      "title_en": "The 3 O'Clock Letter",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n5_the_3_o_clock_letter/ch01.json",
+      "version": 1
+    }
+  ]
+}

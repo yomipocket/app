@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_torokko",
+  "title_ja": "トロッコ",
+  "title_en": "The Handcar",
+  "author": "芥川龍之介",
+  "level": "N2",
+  "type": "Classic",
+  "difficulty": "MEDIUM",
+  "description": "Eight-year-old Ryohei helps two rail workers push a construction handcar far down the line, then has to walk home alone as dusk settles over the tracks.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_torokko/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_torokko_ch01",
+      "title_ja": "トロッコ",
+      "title_en": "The Handcar",
+      "url": "https://www.aozora.gr.jp/cards/000879/files/43016_16836.html",
+      "version": 1
+    }
+  ]
+}

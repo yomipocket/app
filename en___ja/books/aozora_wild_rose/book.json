@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_wild_rose",
+  "title_ja": "野ばら",
+  "title_en": "Wild Rose",
+  "author": "小川未明",
+  "level": "N3",
+  "type": "Fairy Tale",
+  "difficulty": "EASY",
+  "description": "Two border guards from neighboring countries—an older man and a young soldier—pass quiet days together beside a blooming wild rose. Plain grammar, gentle repetition, and a moving ending make it an ideal early read.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_wild_rose/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_wild_rose_ch01",
+      "title_ja": "野ばら",
+      "title_en": "Wild Rose",
+      "url": "https://www.aozora.gr.jp/cards/001475/files/51034_47932.html",
+      "version": 1
+    }
+  ]
+}

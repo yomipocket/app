@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "n5_the_11_pm_train",
+  "title_ja": "よる十一じのでんしゃ",
+  "title_en": "The 11 PM Train",
+  "author": "YomiPocket Original",
+  "level": "N5",
+  "type": "Suspense",
+  "difficulty": "EASY",
+  "description": "A sleeping commuter wakes up alone at a dark, nameless, frozen train station.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n5_the_11_pm_train/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "n5_the_11_pm_train_ch01",
+      "title_ja": "よる十一じのでんしゃ",
+      "title_en": "The 11 PM Train",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n5_the_11_pm_train/ch01.json",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_blue_button",
+  "title_ja": "青いボタン",
+  "title_en": "The Blue Button",
+  "author": "小川未明",
+  "level": "N3",
+  "type": "Fairy Tale",
+  "difficulty": "EASY",
+  "description": "A small lost blue button sets off a quiet, tender chain of moments in modern kanji and kana. Short paragraphs make it an approachable warm-up read.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_blue_button/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_blue_button_ch01",
+      "title_ja": "青いボタン",
+      "title_en": "The Blue Button",
+      "url": "https://www.aozora.gr.jp/cards/001475/files/53452_50576.html",
+      "version": 1
+    }
+  ]
+}

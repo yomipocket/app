@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_momotaro",
+  "title_ja": "桃太郎",
+  "title_en": "Momotaro",
+  "author": "楠山正雄",
+  "level": "N4-N3",
+  "type": "Folk Tale",
+  "difficulty": "EASY",
+  "description": "Born from a giant peach, a brave boy befriends a dog, monkey, and pheasant to set sail for Ogre Island.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_momotaro/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_momotaro_ch01",
+      "title_ja": "桃太郎",
+      "title_en": "Momotaro",
+      "url": "https://www.aozora.gr.jp/cards/000329/files/18376_12100.html",
+      "version": 1
+    }
+  ]
+}

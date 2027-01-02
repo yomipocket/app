@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_hanasaka_jijii",
+  "title_ja": "花咲かじじい",
+  "title_en": "The Old Man Who Made Trees Blossom",
+  "author": "楠山正雄",
+  "level": "N4-N3",
+  "type": "Folk Tale",
+  "difficulty": "EASY",
+  "description": "A loyal dog brings fortune to a kind old couple while their greedy neighbor learns the cost of imitation.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_hanasaka_jijii/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_hanasaka_jijii_ch01",
+      "title_ja": "花咲かじじい",
+      "title_en": "The Old Man Who Made Trees Blossom",
+      "url": "https://www.aozora.gr.jp/cards/000329/files/3391.html",
+      "version": 1
+    }
+  ]
+}

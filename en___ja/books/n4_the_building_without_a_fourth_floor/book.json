@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "n4_the_building_without_a_fourth_floor",
+  "title_ja": "四階のないビル",
+  "title_en": "The Building Without a Fourth Floor",
+  "author": "YomiPocket Original",
+  "level": "N4",
+  "type": "Psychological Suspense / Strange Building",
+  "difficulty": "EASY",
+  "description": "Hired to deliver one sealed box, I discover a hidden floor between three and five.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n4_the_building_without_a_fourth_floor/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "n4_the_building_without_a_fourth_floor_ch01",
+      "title_ja": "四階のないビル",
+      "title_en": "The Building Without a Fourth Floor",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n4_the_building_without_a_fourth_floor/ch01.json",
+      "version": 1
+    }
+  ]
+}

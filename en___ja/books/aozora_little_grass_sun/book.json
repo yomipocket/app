@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_little_grass_sun",
+  "title_ja": "小さな草と太陽",
+  "title_en": "The Little Grass and the Sun",
+  "author": "小川未明",
+  "level": "N4-N3",
+  "type": "Fairy Tale",
+  "difficulty": "EASY",
+  "description": "A tiny blade of grass sprouts by a garden fence in early spring, stretching eagerly toward the warm sun.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_little_grass_sun/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_little_grass_sun_ch01",
+      "title_ja": "小さな草と太陽",
+      "title_en": "The Little Grass and the Sun",
+      "url": "https://www.aozora.gr.jp/cards/001475/files/51032_46243.html",
+      "version": 1
+    }
+  ]
+}

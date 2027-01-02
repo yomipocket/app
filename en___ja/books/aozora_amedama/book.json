@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_amedama",
+  "title_ja": "飴だま",
+  "title_en": "Amedama",
+  "author": "新美南吉",
+  "level": "N3",
+  "type": "Fairy Tale",
+  "difficulty": "EASY",
+  "description": "On a warm spring day, a mother and her two children share a river ferry with a stern-looking samurai. One scene, lively dialogue, and under 1,000 characters make it an effortless first win.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_amedama/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_amedama_ch01",
+      "title_ja": "飴だま",
+      "title_en": "Amedama",
+      "url": "https://www.aozora.gr.jp/cards/000121/files/4723_13209.html",
+      "version": 1
+    }
+  ]
+}

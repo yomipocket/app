@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_moonlit_glasses",
+  "title_ja": "月夜とめがね",
+  "title_en": "Moonlit Night and Glasses",
+  "author": "小川未明",
+  "level": "N3",
+  "type": "Fairy Tale",
+  "difficulty": "EASY",
+  "description": "On a quiet moonlit evening, an old woman buys a pair of glasses from a curious peddler—and suddenly sees a magical visitor at her door. Short, poetic sentences that feel rewarding to finish in one sitting.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_moonlit_glasses/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_moonlit_glasses_ch01",
+      "title_ja": "月夜とめがね",
+      "title_en": "Moonlit Night and Glasses",
+      "url": "https://www.aozora.gr.jp/cards/001475/files/54404_46246.html",
+      "version": 1
+    }
+  ]
+}

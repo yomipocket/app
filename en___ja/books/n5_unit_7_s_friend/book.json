@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "n5_unit_7_s_friend",
+  "title_ja": "七ごうのともだち",
+  "title_en": "Unit 7's Friend",
+  "author": "YomiPocket Original",
+  "level": "N5",
+  "type": "Light Sci-Fi",
+  "difficulty": "EASY",
+  "description": "A small cleaning robot finds something upstairs that changes its quiet nightly routine.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n5_unit_7_s_friend/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "n5_unit_7_s_friend_ch01",
+      "title_ja": "七ごうのともだち",
+      "title_en": "Unit 7's Friend",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n5_unit_7_s_friend/ch01.json",
+      "version": 1
+    }
+  ]
+}

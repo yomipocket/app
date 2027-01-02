@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_gongoro_bell",
+  "title_ja": "ごんごろ鐘",
+  "title_en": "The Gongoro Bell",
+  "author": "新美南吉",
+  "level": "N3",
+  "type": "Folk Tale",
+  "difficulty": "EASY",
+  "description": "Set around a temple bell in a rural town, this lively tale blends everyday dialogue with gentle humor. Written in modern kanji and kana with clear scene breaks.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_gongoro_bell/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_gongoro_bell_ch01",
+      "title_ja": "ごんごろ鐘",
+      "title_en": "The Gongoro Bell",
+      "url": "https://www.aozora.gr.jp/cards/000121/files/629_34386.html",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_mittens",
+  "title_ja": "手袋を買いに",
+  "title_en": "Buying Mittens",
+  "author": "新美南吉",
+  "level": "N3",
+  "type": "Fairy Tale",
+  "difficulty": "EASY",
+  "description": "A young fox ventures into a snowy town for the very first time to buy warm winter mittens. Gentle dialogue and cozy winter imagery make this one of the warmest first reads in Japanese.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_mittens/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_mittens_ch01",
+      "title_ja": "手袋を買いに",
+      "title_en": "Buying Mittens",
+      "url": "https://www.aozora.gr.jp/cards/000121/files/637_13341.html",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "n5_the_tea_shop_of_the_moon",
+  "title_ja": "月のお茶や",
+  "title_en": "The Tea Shop of the Moon",
+  "author": "YomiPocket Original",
+  "level": "N5",
+  "type": "Magical Folklore",
+  "difficulty": "EASY",
+  "description": "Under a full moon, a glowing tea shop appears behind the old shrine.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n5_the_tea_shop_of_the_moon/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "n5_the_tea_shop_of_the_moon_ch01",
+      "title_ja": "月のお茶や",
+      "title_en": "The Tea Shop of the Moon",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n5_the_tea_shop_of_the_moon/ch01.json",
+      "version": 1
+    }
+  ]
+}

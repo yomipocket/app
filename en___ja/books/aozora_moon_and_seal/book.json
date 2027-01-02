@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_moon_and_seal",
+  "title_ja": "月とあざらし",
+  "title_en": "The Moon and the Seal",
+  "author": "小川未明",
+  "level": "N4-N3",
+  "type": "Fairy Tale",
+  "difficulty": "EASY",
+  "description": "On a frozen northern sea, a grieving seal asks the gentle moon for news and receives a surprising gift.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_moon_and_seal/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_moon_and_seal_ch01",
+      "title_ja": "月とあざらし",
+      "title_en": "The Moon and the Seal",
+      "url": "https://www.aozora.gr.jp/cards/001475/files/52979_63335.html",
+      "version": 1
+    }
+  ]
+}

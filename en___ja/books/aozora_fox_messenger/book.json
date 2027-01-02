@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_fox_messenger",
+  "title_ja": "狐のつかい",
+  "title_en": "The Fox's Errand",
+  "author": "新美南吉",
+  "level": "N3",
+  "type": "Fairy Tale",
+  "difficulty": "EASY",
+  "description": "A brisk, character-driven story written in clean modern orthography. Natural conversation keeps sentence structure familiar before stepping up to medium classics.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_fox_messenger/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_fox_messenger_ch01",
+      "title_ja": "狐のつかい",
+      "title_en": "The Fox's Errand",
+      "url": "https://www.aozora.gr.jp/cards/000121/files/4677_8215.html",
+      "version": 1
+    }
+  ]
+}

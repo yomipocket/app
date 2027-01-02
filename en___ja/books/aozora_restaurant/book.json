@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_restaurant",
+  "title_ja": "注文の多い料理店",
+  "title_en": "The Restaurant of Many Orders",
+  "author": "宮沢賢治",
+  "level": "N2-N1",
+  "type": "Mystery",
+  "difficulty": "MEDIUM",
+  "description": "Lost in the mountains, two proud hunters stumble into an inviting Western restaurant with increasingly bizarre requests written on every door. Clever, suspenseful, and full of memorable onomatopoeia.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_restaurant/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_restaurant_ch01",
+      "title_ja": "注文の多い料理店",
+      "title_en": "The Restaurant of Many Orders",
+      "url": "https://www.aozora.gr.jp/cards/000081/files/43754_17659.html",
+      "version": 1
+    }
+  ]
+}

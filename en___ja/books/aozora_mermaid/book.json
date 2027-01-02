@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_mermaid",
+  "title_ja": "赤いろうそくと人魚",
+  "title_en": "The Red Candles and the Mermaid",
+  "author": "小川未明",
+  "level": "N2-N1",
+  "type": "Dark Fairy Tale",
+  "difficulty": "MEDIUM",
+  "description": "In a windswept northern port town, a mermaid entrusts her newborn daughter to a kind elderly candle-making couple. Atmospheric prose and emotional storytelling step up your narrative comprehension.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_mermaid/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_mermaid_ch01",
+      "title_ja": "赤いろうそくと人魚",
+      "title_en": "The Red Candles and the Mermaid",
+      "url": "https://www.aozora.gr.jp/cards/001475/files/51005_46224.html",
+      "version": 1
+    }
+  ]
+}

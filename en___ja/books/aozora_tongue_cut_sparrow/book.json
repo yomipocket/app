@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_tongue_cut_sparrow",
+  "title_ja": "舌切りすずめ",
+  "title_en": "The Tongue-Cut Sparrow",
+  "author": "楠山正雄",
+  "level": "N4-N3",
+  "type": "Folk Tale",
+  "difficulty": "EASY",
+  "description": "A kind old man journeys into the mountains to find his missing sparrow and faces a choice between two boxes.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_tongue_cut_sparrow/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_tongue_cut_sparrow_ch01",
+      "title_ja": "舌切りすずめ",
+      "title_en": "The Tongue-Cut Sparrow",
+      "url": "https://www.aozora.gr.jp/cards/000329/files/18378_12098.html",
+      "version": 1
+    }
+  ]
+}

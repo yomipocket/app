@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "n5_the_old_map_and_the_sea_stone",
+  "title_ja": "ふるいちずと海のいし",
+  "title_en": "The Old Map and the Sea Stone",
+  "author": "YomiPocket Original",
+  "level": "N5",
+  "type": "Adventure",
+  "difficulty": "EASY",
+  "description": "Two siblings follow a faded family map toward a hidden seaside treasure.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n5_the_old_map_and_the_sea_stone/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "n5_the_old_map_and_the_sea_stone_ch01",
+      "title_ja": "ふるいちずと海のいし",
+      "title_en": "The Old Map and the Sea Stone",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n5_the_old_map_and_the_sea_stone/ch01.json",
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_urashima_taro",
+  "title_ja": "浦島太郎",
+  "title_en": "Urashima Taro",
+  "author": "楠山正雄",
+  "level": "N4-N3",
+  "type": "Folk Tale",
+  "difficulty": "EASY",
+  "description": "After rescuing a sea turtle, a fisherman rides beneath the waves to the Dragon Palace where time moves strangely.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_urashima_taro/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_urashima_taro_ch01",
+      "title_ja": "浦島太郎",
+      "title_en": "Urashima Taro",
+      "url": "https://www.aozora.gr.jp/cards/000329/files/3390_33153.html",
+      "version": 1
+    }
+  ]
+}

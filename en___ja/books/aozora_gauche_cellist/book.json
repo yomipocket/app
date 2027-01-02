@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_gauche_cellist",
+  "title_ja": "セロ弾きのゴーシュ",
+  "title_en": "Gauche the Cellist",
+  "author": "宮沢賢治",
+  "level": "N2",
+  "type": "Classic",
+  "difficulty": "MEDIUM",
+  "description": "Scolded by his conductor before a big concert, a clumsy town cellist gets unexpected late-night practice visits from neighborhood animals. Repeating nightly visits keep the vocabulary easy to follow.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_gauche_cellist/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_gauche_cellist_ch01",
+      "title_ja": "セロ弾きのゴーシュ",
+      "title_en": "Gauche the Cellist",
+      "url": "https://www.aozora.gr.jp/cards/000081/files/470_15407.html",
+      "version": 1
+    }
+  ]
+}

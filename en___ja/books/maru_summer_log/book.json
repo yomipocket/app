@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "id": "maru_summer_log",
+  "title_ja": "海と山の夏、まるの警備日誌",
+  "title_en": "Summer by the Sea and Mountains: Maru's Security Log",
+  "author": "YomiPocket Original",
+  "level": "N5-N4",
+  "type": "Comedy",
+  "difficulty": "EASY",
+  "description": "A 10-chapter comedic summer novel from a proud dog's POV — guarding Grandma's watermelons from a cool mountain cat.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "maru_summer_ch01",
+      "title_ja": "海と山の家、僕の大仕事",
+      "title_en": "The House by the Sea and Mountains, My Big Job",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch01.json",
+      "version": 1
+    },
+    {
+      "id": "maru_summer_ch02",
+      "title_ja": "海のカニと、僕のまじめな戦争",
+      "title_en": "The Beach Crabs and My Serious War",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch02.json",
+      "version": 1
+    },
+    {
+      "id": "maru_summer_ch03",
+      "title_ja": "赤いバイクの怪しい男",
+      "title_en": "The Suspicious Man on the Red Bike",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch03.json",
+      "version": 1
+    },
+    {
+      "id": "maru_summer_ch04",
+      "title_ja": "山の猫ボス、クロとの交渉",
+      "title_en": "Negotiations with Kuro, the Mountain Cat Boss",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch04.json",
+      "version": 1
+    },
+    {
+      "id": "maru_summer_ch05",
+      "title_ja": "夏の雷と、掃除機の親戚",
+      "title_en": "The Summer Thunderstorm and the Vacuum's Cousin",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch05.json",
+      "version": 1
+    },
+    {
+      "id": "maru_summer_ch06",
+      "title_ja": "セミ捕り大作戦と、大失敗",
+      "title_en": "Operation Cicada Catch and Total Disaster",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch06.json",
+      "version": 1
+    },
+    {
+      "id": "maru_summer_ch07",
+      "title_ja": "夜のスイカ守り、秘密の見張り",
+      "title_en": "Nighttime Watermelon Stakeout",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch07.json",
+      "version": 1
+    },
+    {
+      "id": "maru_summer_ch08",
+      "title_ja": "お風呂の裏切りと、白い泡のモンスター",
+      "title_en": "Bath Time Betrayal and the White Foam Monster",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch08.json",
+      "version": 1
+    },
+    {
+      "id": "maru_summer_ch09",
+      "title_ja": "山道ハイキングと、白い煙の謎",
+      "title_en": "The Mountain Trail Hike and the Mystery of the White Steam",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch09.json",
+      "version": 1
+    },
+    {
+      "id": "maru_summer_ch10",
+      "title_ja": "夏祭りの花火と、焼き鳥の休戦",
+      "title_en": "Summer Festival Fireworks and the Yakitori Truce",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/maru_summer_log/ch10.json",
+      "version": 1
+    }
+  ]
+}

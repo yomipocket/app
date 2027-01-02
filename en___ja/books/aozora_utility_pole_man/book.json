@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_utility_pole_man",
+  "title_ja": "電信柱と妙な男",
+  "title_en": "The Utility Pole and the Odd Man",
+  "author": "小川未明",
+  "level": "N4-N3",
+  "type": "Fable",
+  "difficulty": "EASY",
+  "description": "A lonely man who dislikes people strikes up an unlikely friendship and goes for a walk with a utility pole.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_utility_pole_man/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_utility_pole_man_ch01",
+      "title_ja": "電信柱と妙な男",
+      "title_en": "The Utility Pole and the Odd Man",
+      "url": "https://www.aozora.gr.jp/cards/001475/files/50977_46402.html",
+      "version": 1
+    }
+  ]
+}

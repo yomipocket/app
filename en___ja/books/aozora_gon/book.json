@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_gon",
+  "title_ja": "ごん狐",
+  "title_en": "Gon the Little Fox",
+  "author": "新美南吉",
+  "level": "N2-N1",
+  "type": "Classic",
+  "difficulty": "MEDIUM",
+  "description": "After a careless prank goes wrong, a mischievous little fox secretly brings gifts to make amends. Read in schools across Japan, it introduces slightly richer rural vocabulary with an unforgettable ending.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_gon/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_gon_ch01",
+      "title_ja": "ごん狐",
+      "title_en": "Gon the Little Fox",
+      "url": "https://www.aozora.gr.jp/cards/000121/files/628_14895.html",
+      "version": 1
+    }
+  ]
+}

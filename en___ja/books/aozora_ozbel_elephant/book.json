@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_ozbel_elephant",
+  "title_ja": "オツベルと象",
+  "title_en": "Ozbel and the Elephant",
+  "author": "宮沢賢治",
+  "level": "N2",
+  "type": "Fable",
+  "difficulty": "MEDIUM",
+  "description": "A greedy landowner puts a trusting white elephant to work until the other elephants rally to free it. Lively dialogue and five short Sunday sections keep a longer story moving.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_ozbel_elephant/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_ozbel_elephant_ch01",
+      "title_ja": "オツベルと象",
+      "title_en": "Ozbel and the Elephant",
+      "url": "https://www.aozora.gr.jp/cards/000081/files/466_42316.html",
+      "version": 1
+    }
+  ]
+}

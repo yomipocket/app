@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "n4_the_third_tuesday",
+  "title_ja": "三回目の火曜日",
+  "title_en": "The Third Tuesday",
+  "author": "YomiPocket Original",
+  "level": "N4",
+  "type": "Sci-Fi / Time-Loop Mystery",
+  "difficulty": "EASY",
+  "description": "One man keeps reliving Tuesday morning, until a stranger reveals who broke time.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n4_the_third_tuesday/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "n4_the_third_tuesday_ch01",
+      "title_ja": "三回目の火曜日",
+      "title_en": "The Third Tuesday",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n4_the_third_tuesday/ch01.json",
+      "version": 1
+    }
+  ]
+}

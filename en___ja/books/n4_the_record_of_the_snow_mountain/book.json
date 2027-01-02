@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "n4_the_record_of_the_snow_mountain",
+  "title_ja": "雪山の記録",
+  "title_en": "The Record of the Snow Mountain",
+  "author": "YomiPocket Original",
+  "level": "N4",
+  "type": "Expedition / Historical Adventure",
+  "difficulty": "EASY",
+  "description": "Three climbers brave a deadly blizzard searching for a vanished expedition's final secret.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n4_the_record_of_the_snow_mountain/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "n4_the_record_of_the_snow_mountain_ch01",
+      "title_ja": "雪山の記録",
+      "title_en": "The Record of the Snow Mountain",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n4_the_record_of_the_snow_mountain/ch01.json",
+      "version": 1
+    }
+  ]
+}

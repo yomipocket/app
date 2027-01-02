@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_spider",
+  "title_ja": "蜘蛛の糸",
+  "title_en": "The Spider's Thread",
+  "author": "芥川龍之介",
+  "level": "N2-N1",
+  "type": "Classic",
+  "difficulty": "MEDIUM",
+  "description": "One tiny act of mercy earns a notorious thief a single shimmering spider's thread reaching down from paradise. A crisp, iconic taste of real Japanese literature that is surprisingly short.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_spider/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_spider_ch01",
+      "title_ja": "蜘蛛の糸",
+      "title_en": "The Spider's Thread",
+      "url": "https://www.aozora.gr.jp/cards/000879/files/92_14545.html",
+      "version": 1
+    }
+  ]
+}

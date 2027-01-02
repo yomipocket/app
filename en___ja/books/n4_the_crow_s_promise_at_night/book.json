@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "n4_the_crow_s_promise_at_night",
+  "title_ja": "夜のカラスと約束",
+  "title_en": "The Crow's Promise at Night",
+  "author": "YomiPocket Original",
+  "level": "N4",
+  "type": "Supernatural / Folklore Twist",
+  "difficulty": "EASY",
+  "description": "Perched above a quiet village, one mountain crow watches a secret promise unfold.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n4_the_crow_s_promise_at_night/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "n4_the_crow_s_promise_at_night_ch01",
+      "title_ja": "夜のカラスと約束",
+      "title_en": "The Crow's Promise at Night",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n4_the_crow_s_promise_at_night/ch01.json",
+      "version": 1
+    }
+  ]
+}

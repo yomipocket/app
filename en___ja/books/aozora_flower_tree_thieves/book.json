@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_flower_tree_thieves",
+  "title_ja": "花のき村と盗人たち",
+  "title_en": "The Thieves of Flower Tree Village",
+  "author": "新美南吉",
+  "level": "N3-N2",
+  "type": "Folk Tale",
+  "difficulty": "MEDIUM",
+  "description": "Five thieves slip into a peaceful village looking for easy loot, only to be disarmed by the townspeople's kindness. Simple sentences paired with everyday craft words build reading stamina.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_flower_tree_thieves/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_flower_tree_thieves_ch01",
+      "title_ja": "花のき村と盗人たち",
+      "title_en": "The Thieves of Flower Tree Village",
+      "url": "https://www.aozora.gr.jp/cards/000121/files/630_21624.html",
+      "version": 1
+    }
+  ]
+}

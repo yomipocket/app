@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_toshishun",
+  "title_ja": "杜子春",
+  "title_en": "Toshishun",
+  "author": "芥川龍之介",
+  "level": "N2",
+  "type": "Classic",
+  "difficulty": "MEDIUM",
+  "description": "After gaining and losing two fortunes in ancient Luoyang, a young man asks a mountain sage to train him—only to face a test of silence. Uses the modern-kana Aozora edition rather than the older spelling file.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_toshishun/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_toshishun_ch01",
+      "title_ja": "杜子春",
+      "title_en": "Toshishun",
+      "url": "https://www.aozora.gr.jp/cards/000879/files/43015_17432.html",
+      "version": 1
+    }
+  ]
+}

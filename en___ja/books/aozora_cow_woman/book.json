@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_cow_woman",
+  "title_ja": "牛女",
+  "title_en": "The Cow Woman",
+  "author": "小川未明",
+  "level": "N3-N2",
+  "type": "Fairy Tale",
+  "difficulty": "EASY",
+  "description": "A quiet, hardworking mother in a mountain village watches over her child and the family apple orchard. Steady narration and modern spelling keep the pace comfortable.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_cow_woman/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_cow_woman_ch01",
+      "title_ja": "牛女",
+      "title_en": "The Cow Woman",
+      "url": "https://www.aozora.gr.jp/cards/001475/files/50993_46240.html",
+      "version": 1
+    }
+  ]
+}

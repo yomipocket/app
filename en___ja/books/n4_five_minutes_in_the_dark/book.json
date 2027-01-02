@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "n4_five_minutes_in_the_dark",
+  "title_ja": "五分間の停電",
+  "title_en": "Five Minutes in the Dark",
+  "author": "YomiPocket Original",
+  "level": "N4",
+  "type": "Detective / Whodunit Mystery",
+  "difficulty": "EASY",
+  "description": "During a sudden five-minute blackout, a priceless stone vanishes inside a locked room.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n4_five_minutes_in_the_dark/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "n4_five_minutes_in_the_dark_ch01",
+      "title_ja": "五分間の停電",
+      "title_en": "Five Minutes in the Dark",
+      "url": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/n4_five_minutes_in_the_dark/ch01.json",
+      "version": 1
+    }
+  ]
+}

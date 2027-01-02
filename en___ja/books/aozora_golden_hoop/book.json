@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_golden_hoop",
+  "title_ja": "金の輪",
+  "title_en": "The Golden Hoop",
+  "author": "小川未明",
+  "level": "N3",
+  "type": "Fairy Tale",
+  "difficulty": "EASY",
+  "description": "On a bright winter afternoon, a recovering boy meets a quiet companion rolling a shining golden hoop down the street. Short sentences and modern kana make it an easy warm-up.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_golden_hoop/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_golden_hoop_ch01",
+      "title_ja": "金の輪",
+      "title_en": "The Golden Hoop",
+      "url": "https://www.aozora.gr.jp/cards/001475/files/54408_46242.html",
+      "version": 1
+    }
+  ]
+}

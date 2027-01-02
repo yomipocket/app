@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "aozora_nighthawk_star",
+  "title_ja": "よだかの星",
+  "title_en": "The Nighthawk Star",
+  "author": "宮沢賢治",
+  "level": "N3-N2",
+  "type": "Classic",
+  "difficulty": "MEDIUM",
+  "description": "Teased by larger birds for his plain looks, a gentle nighthawk climbs higher into the cold night sky until he burns as a quiet blue star near Cassiopeia.",
+  "coverUrl": "https://raw.githubusercontent.com/yomipocket/app/main/en___ja/books/aozora_nighthawk_star/cover.png",
+  "version": 1,
+  "chapters": [
+    {
+      "id": "aozora_nighthawk_star_ch01",
+      "title_ja": "よだかの星",
+      "title_en": "The Nighthawk Star",
+      "url": "https://www.aozora.gr.jp/cards/000081/files/473_42318.html",
+      "version": 1
+    }
+  ]
+}
